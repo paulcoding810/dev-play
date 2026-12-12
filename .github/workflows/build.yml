@@ -36,6 +36,8 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
+      - run: pnpm test
+
       - name: Create chrome artifacts
         run: pnpm zip
 
